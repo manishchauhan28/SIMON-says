@@ -3,23 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="siamon.css">
+    <title>Simon Says | Memory Game</title>
+    <link rel="stylesheet" href="simon.css">
 </head>
 <body>
-    <h1>SIMON SAY GAME</h1>
-    <h2>Press any key to start the game</h2>
-    <div class="btn-container">
-        <div class="line-one">
-            <div class="btn red" type="button" id="red">1</div>
-            <div class="btn yellow" type="button" id="yellow">2</div>
+
+    <main class="game-wrapper">
+
+        <div class="game-tag">
+            <span class="status-dot"></span>
+            MEMORY CHALLENGE
         </div>
-        <div class="line-two">
-            <div class="btn green" type="button" id="blue">3</div>
-            <div class="btn purple" type="button" id="purple">4</div>
+
+        <h1>SIMON <span>SAYS</span></h1>
+
+        <p class="subtitle">
+            Train your brain. Follow the pattern.
+        </p>
+
+        <div class="game-status">
+            <h2>Press any key to start the game</h2>
         </div>
-    </div>
+
+        <div class="btn-container">
+
+            <div class="line-one">
+
+                <button class="btn red" id="red" type="button">
+                    <span class="symbol">○</span>
+                    <span class="number">01</span>
+                </button>
+
+                <button class="btn yellow" id="yellow" type="button">
+                    <span class="symbol">△</span>
+                    <span class="number">02</span>
+                </button>
+
+            </div>
+
+            <div class="line-two">
+
+                <button class="btn green" id="blue" type="button">
+                    <span class="symbol">□</span>
+                    <span class="number">03</span>
+                </button>
+
+                <button class="btn purple" id="purple" type="button">
+                    <span class="symbol">◇</span>
+                    <span class="number">04</span>
+                </button>
+
+            </div>
+        </div>
+        <div class="instructions">
+            <span>🧠</span>
+            Remember. Repeat. Level up.
+        </div>
+
+        <footer>
+            Designed for focus and fun
+        </footer>
+
+    </main>
+
     <script src="simon.js"></script>
+
 </body>
 </html>
-
